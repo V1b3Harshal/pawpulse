@@ -66,7 +66,7 @@ export default function Referrals() {
               </div>
               <h3 className="text-xl font-black text-slate-900">Your Unique Referral Link</h3>
               <p className="text-slate-650 text-xs sm:text-sm leading-relaxed font-medium">
-                Copy your customized invitation reference path. When a friend signs up for Pawpulse Premium, you both get a $10 credit.
+                Copy your customized invitation reference path. When a friend signs up for PawPulse Premium, you both get a $10 credit.
               </p>
             </div>
 

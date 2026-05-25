@@ -88,7 +88,7 @@ export default function Comparison() {
             transition={{ delay: 0.2 }}
             className="text-slate-500 text-lg font-medium mb-8"
           >
-            See how Pawpulse compares against traditional paper schedules and standard free tools.
+            See how PawPulse compares against traditional paper schedules and standard free tools.
           </motion.p>
 
           {/* Pricing Toggle inside Comparison */}
@@ -125,12 +125,12 @@ export default function Comparison() {
                 <tr className="border-b border-slate-200 text-[10px] uppercase font-black tracking-widest text-slate-400">
                   <th className="p-5 w-[30%]">Core Capabilities</th>
                   <th className="p-5 text-center w-[20%]">Traditional Care</th>
-                  <th className="p-5 text-center w-[20%]">Pawpulse Free</th>
+                  <th className="p-5 text-center w-[20%]">PawPulse Free</th>
                   {/* Highlight Premium Tier Column with emerald borders */}
                   <th className="p-5 text-center w-[30%] bg-emerald-50/30 border-x border-emerald-100 text-emerald-800 font-extrabold relative">
                     <div className="flex items-center justify-center gap-1">
                       <Zap className="w-3.5 h-3.5 text-emerald-600 fill-emerald-500/20" />
-                      <span>Pawpulse Premium</span>
+                      <span>PawPulse Premium</span>
                     </div>
                   </th>
                 </tr>

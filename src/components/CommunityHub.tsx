@@ -30,14 +30,14 @@ const QA_DATA: QAItem[] = [
     id: 1,
     question: 'How many daily miles are recommended for an 18-month Husky?',
     answersCount: 5,
-    bestAnswer: 'For an 18-month Siberian Husky, veterinarians generally recommend 3 to 5 miles of structured cardiovascular activity daily, split into morning and evening walks. Keep logs consistent using Pawpulse to avoid over-exertion during high temperatures.',
+    bestAnswer: 'For an 18-month Siberian Husky, veterinarians generally recommend 3 to 5 miles of structured cardiovascular activity daily, split into morning and evening walks. Keep logs consistent using PawPulse to avoid over-exertion during high temperatures.',
     askedBy: 'Marcus H. • Portland, OR',
   },
   {
     id: 2,
     question: 'Safest grain-free wet diets for senior cats with renal concerns?',
     answersCount: 12,
-    bestAnswer: 'Always consult your vet first, but renal-safe diets require low phosphorus levels. Look for wet diets specifically formulated for kidney health. Logging water consumption and tracking urinalysis markers in Pawpulse helps prevent dehydration crises.',
+    bestAnswer: 'Always consult your vet first, but renal-safe diets require low phosphorus levels. Look for wet diets specifically formulated for kidney health. Logging water consumption and tracking urinalysis markers in PawPulse helps prevent dehydration crises.',
     askedBy: 'Clara D. • Seattle, WA',
   },
   {

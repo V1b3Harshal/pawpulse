@@ -233,7 +233,7 @@ export default function Emergency() {
                     <ShieldAlert className="w-3.5 h-3.5 text-white" />
                     <span>Pet Emergency File</span>
                   </div>
-                  <span className="text-[8px] text-white/70">Pawpulse Platform</span>
+                  <span className="text-[8px] text-white/70">PawPulse Platform</span>
                 </div>
 
                 {/* Details */}

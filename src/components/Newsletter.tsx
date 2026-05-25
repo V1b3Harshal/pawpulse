@@ -185,7 +185,7 @@ export default function Newsletter() {
                     <div>
                       <h4 className="text-2xl font-black text-slate-900">You Are In! 🎉</h4>
                       <p className="text-slate-500 text-xs sm:text-sm mt-1.5 leading-relaxed max-w-sm mx-auto font-medium">
-                        Welcome to Pawpulse Insights, <span className="text-emerald-600 font-extrabold">{formData.name}</span>. We've queued vaccine timeline indicators and breed benchmarks for your <span className="text-emerald-600 font-extrabold">{formData.petType}</span>!
+                        Welcome to PawPulse Insights, <span className="text-emerald-600 font-extrabold">{formData.name}</span>. We've queued vaccine timeline indicators and breed benchmarks for your <span className="text-emerald-600 font-extrabold">{formData.petType}</span>!
                       </p>
                     </div>
 
