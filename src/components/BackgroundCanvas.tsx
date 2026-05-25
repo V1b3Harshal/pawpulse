@@ -23,13 +23,13 @@ export default function BackgroundCanvas() {
     }
 
     const particles: Particle[] = [];
-    const particleCount = Math.min(80, Math.floor((width * height) / 20000));
+    const particleCount = Math.min(40, Math.floor((width * height) / 40000));
     for (let i = 0; i < particleCount; i++) {
       particles.push({
         x: Math.random() * width,
         y: Math.random() * height,
-        vx: (Math.random() - 0.5) * 0.5,
-        vy: (Math.random() - 0.5) * 0.5,
+        vx: (Math.random() - 0.5) * 0.4,
+        vy: (Math.random() - 0.5) * 0.4,
         radius: Math.random() * 2 + 1,
         alpha: Math.random() * 0.4 + 0.1,
       });
@@ -61,11 +61,11 @@ export default function BackgroundCanvas() {
           const dx = p1.x - p2.x;
           const dy = p1.y - p2.y;
           const dist = Math.sqrt(dx * dx + dy * dy);
-          if (dist < 150) {
+          if (dist < 100) {
             ctx.beginPath();
             ctx.moveTo(p1.x, p1.y);
             ctx.lineTo(p2.x, p2.y);
-            ctx.strokeStyle = `rgba(16, 185, 129, ${0.12 * (1 - dist / 150)})`;
+            ctx.strokeStyle = `rgba(16, 185, 129, ${0.12 * (1 - dist / 100)})`;
             ctx.lineWidth = 0.6;
             ctx.stroke();
           }
@@ -81,5 +81,12 @@ export default function BackgroundCanvas() {
     };
   }, []);
 
-  return <canvas ref={canvasRef} className="fixed inset-0 pointer-events-none z-0" />;
+  return (
+    <canvas 
+      ref={canvasRef} 
+      className="fixed inset-0 pointer-events-none z-0 [will-change:transform]" 
+      style={{ transform: 'translate3d(0, 0, 0)' }}
+    />
+  );
 }
+
