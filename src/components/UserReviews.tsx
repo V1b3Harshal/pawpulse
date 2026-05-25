@@ -129,7 +129,7 @@ export default function UserReviews() {
 
   // Load helpfulness records from localStorage safely
   useEffect(() => {
-    const saved = localStorage.getItem('pethorizon_helpful_clicks');
+    const saved = localStorage.getItem('pawpulse_helpful_clicks');
     if (saved) {
       try {
         setClickedHelpful(JSON.parse(saved));
@@ -143,7 +143,7 @@ export default function UserReviews() {
     const isClicked = clickedHelpful[id];
     const nextClicked = { ...clickedHelpful, [id]: !isClicked };
     setClickedHelpful(nextClicked);
-    localStorage.setItem('pethorizon_helpful_clicks', JSON.stringify(nextClicked));
+    localStorage.setItem('pawpulse_helpful_clicks', JSON.stringify(nextClicked));
 
     setReviewsList(prev =>
       prev.map(r => {

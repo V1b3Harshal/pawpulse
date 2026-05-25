@@ -195,7 +195,7 @@ export default function Contact() {
                 <div className="space-y-4">
                   {/* Email */}
                   <a
-                    href="mailto:support@pethorizon.com"
+                    href="mailto:support@pawpulse.com"
                     className="flex items-center gap-4 p-4 rounded-2xl cursor-pointer group"
                     style={{
                       background: 'rgba(255,255,255,0.02)',
@@ -216,7 +216,7 @@ export default function Contact() {
                     </div>
                     <div>
                       <h4 className="font-bold text-white text-sm">Email Support</h4>
-                      <p className="text-emerald-400 text-xs mt-0.5 group-hover:text-emerald-300 transition-colors">support@pethorizon.com</p>
+                      <p className="text-emerald-400 text-xs mt-0.5 group-hover:text-emerald-300 transition-colors">support@pawpulse.com</p>
                     </div>
                   </a>
 

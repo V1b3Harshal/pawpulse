@@ -12,7 +12,7 @@ export default function Hero() {
 
   // SEO Optimization
   useEffect(() => {
-    document.title = 'Pet Horizon – Complete Smart Assistant for Your Pet’s Longevity';
+    document.title = 'pawPULse – Complete Smart Assistant for Your Pet’s Longevity';
     const meta = document.createElement('meta');
     meta.name = 'description';
     meta.content = 'Manage custom medicine regimens, log daily health markers, coordinate shared family pet-sitting tasks, and optimize nutrition with a clinical, veterinarian-approved tracking engine.';

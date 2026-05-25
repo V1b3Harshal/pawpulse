@@ -17,7 +17,7 @@ const LEADERBOARD: Referrer[] = [
 
 export default function Referrals() {
   const [copied, setCopied] = useState<boolean>(false);
-  const inviteLink = 'pethorizon.com/invite/petparent';
+  const inviteLink = 'pawpulse.com/invite/petparent';
 
   const handleCopy = () => {
     navigator.clipboard.writeText(inviteLink);
@@ -66,7 +66,7 @@ export default function Referrals() {
               </div>
               <h3 className="text-xl font-black text-slate-900">Your Unique Referral Link</h3>
               <p className="text-slate-650 text-xs sm:text-sm leading-relaxed font-medium">
-                Copy your customized invitation reference path. When a friend signs up for Pet Horizon Premium, you both get a $10 credit.
+                Copy your customized invitation reference path. When a friend signs up for pawPULse Premium, you both get a $10 credit.
               </p>
             </div>
 

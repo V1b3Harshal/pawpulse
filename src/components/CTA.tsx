@@ -205,7 +205,7 @@ export default function CTA() {
             </h2>
 
             <p className="text-gray-600 text-lg md:text-xl leading-relaxed mb-12 max-w-2xl">
-              Start managing your pets smarter with Pet Horizon today 🐾
+              Start managing your pets smarter with pawPULse today 🐾
             </p>
 
             <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 w-full sm:w-auto">

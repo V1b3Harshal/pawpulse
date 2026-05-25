@@ -15,7 +15,7 @@ const GALLERY_DATA: GalleryItem[] = [
   {
     id: 1,
     url: 'https://images.pexels.com/photos/1805164/pexels-photo-1805164.jpeg',
-    alt: 'Happy golden retriever running in park using Pet Horizon app tracking tools',
+    alt: 'Happy golden retriever running in park using pawPULse app tracking tools',
     petName: 'Max',
     category: 'Dog Tracker',
     defaultHearts: 154,
@@ -104,7 +104,7 @@ export default function GallerySection() {
 
   // Load parent likes from localStorage
   useEffect(() => {
-    const saved = localStorage.getItem('pethorizon_gallery_likes');
+    const saved = localStorage.getItem('pawpulse_gallery_likes');
     if (saved) {
       try {
         setParentHearts(JSON.parse(saved));
@@ -119,7 +119,7 @@ export default function GallerySection() {
     const isLiked = parentHearts[id];
     const nextHearts = { ...parentHearts, [id]: !isLiked };
     setParentHearts(nextHearts);
-    localStorage.setItem('pethorizon_gallery_likes', JSON.stringify(nextHearts));
+    localStorage.setItem('pawpulse_gallery_likes', JSON.stringify(nextHearts));
 
     setGallery(prev =>
       prev.map(item => {
@@ -158,7 +158,7 @@ export default function GallerySection() {
             <h2 className="text-4xl sm:text-5xl font-black text-slate-900 leading-tight">
               Pets Love{' '}
               <span className="bg-gradient-to-r from-emerald-600 to-teal-500 bg-clip-text text-transparent">
-                Pet Horizon
+                pawPULse
               </span>{' '}
               🐕🐈
             </h2>
