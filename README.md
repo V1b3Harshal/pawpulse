@@ -4,6 +4,13 @@
 
 ---
 
+## 🔗 Live Links & Repository
+
+*   **Live Deployment URL:** [https://pawpulse.pages.dev](https://pawpulse.pages.dev)
+*   **GitHub Repository:** [https://github.com/V1b3Harshal/pawpulse](https://github.com/V1b3Harshal/pawpulse)
+
+---
+
 ## 🎯 Project Overview
 
 **PawPulse** is an all-in-one companion platform engineered to coordinate every element of your pet's life. From medical vaccine alerts and daily feeding timelines to household sharing, budget monitoring, and capturing memories in a beautifully stylized diary — PawPulse gives pet owners peace of mind in a unified, premium space.
@@ -11,6 +18,7 @@
 This codebase has been fully upgraded to a strict **TypeScript** structure with a jaw-dropping, luxury **dark-glassmorphism SaaS design**, featuring customized neon accent glows and an interactive background canvas constellation system.
 
 ---
+
 
 ## 🚀 Key Features
 
@@ -76,8 +84,8 @@ Ensure you have **Node.js** installed on your machine.
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/aqib-mansoor/PawPulse.git
-cd PawPulse
+git clone https://github.com/V1b3Harshal/pawpulse.git
+cd pawpulse
 ```
 
 ### 2. Install dependencies
