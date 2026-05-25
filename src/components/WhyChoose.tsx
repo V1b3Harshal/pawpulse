@@ -183,12 +183,12 @@ export default function WhyChoose() {
             className="lg:col-span-5 text-left"
           >
             <span className="text-primary font-bold tracking-wider text-xs uppercase bg-primary/10 px-4 py-2 rounded-full border border-primary/20 shadow-sm inline-block">
-              The pawPULse Advantage
+              The Pawpulse Advantage
             </span>
             <h2 className="text-4xl sm:text-5xl font-black text-gray-900 mt-6 mb-5 leading-tight">
               Why Choose{' '}
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-emerald-600 via-emerald-500 to-teal-600">
-                pawPULse?
+                Pawpulse?
               </span>
             </h2>
             <p className="text-gray-600 leading-relaxed mb-10 text-lg">

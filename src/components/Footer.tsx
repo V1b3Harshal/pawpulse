@@ -185,12 +185,12 @@ export default function Footer() {
               >
                 <img
                   src={logoImg}
-                  alt="pawPULse Logo"
+                  alt="Pawpulse Logo"
                   className="h-10 w-auto object-contain rounded-full"
                 />
               </div>
               <span className="bg-gradient-to-r from-emerald-800 to-teal-600 bg-clip-text text-transparent tracking-wide font-black">
-                pawPULse
+                Pawpulse
               </span>
             </div>
             <p className="text-gray-500 text-sm leading-relaxed mb-8 max-w-sm">
@@ -363,7 +363,7 @@ export default function Footer() {
           transition={{ duration: 0.6, delay: 0.4 }}
           className="flex flex-col sm:flex-row items-center justify-between text-xs text-gray-400 gap-4"
         >
-          <p>pawPULse © 2026 | Smart Pet Care Platform 🐾</p>
+          <p>Pawpulse © 2026 | Smart Pet Care Platform 🐾</p>
           <div className="flex items-center gap-1.5">
             <span>Made with</span>
             <Heart className="w-3.5 h-3.5 text-emerald-500 fill-emerald-500 animate-pulse" />

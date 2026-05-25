@@ -6,7 +6,7 @@
 
 ## 🎯 Project Overview
 
-**pawPULse** is an all-in-one companion platform engineered to coordinate every element of your pet's life. From medical vaccine alerts and daily feeding timelines to household sharing, budget monitoring, and capturing memories in a beautifully stylized diary — pawPULse gives pet owners peace of mind in a unified, premium space.
+**Pawpulse** is an all-in-one companion platform engineered to coordinate every element of your pet's life. From medical vaccine alerts and daily feeding timelines to household sharing, budget monitoring, and capturing memories in a beautifully stylized diary — Pawpulse gives pet owners peace of mind in a unified, premium space.
 
 This codebase has been fully upgraded to a strict **TypeScript** structure with a jaw-dropping, luxury **dark-glassmorphism SaaS design**, featuring customized neon accent glows and an interactive background canvas constellation system.
 
@@ -42,7 +42,7 @@ This codebase has been fully upgraded to a strict **TypeScript** structure with 
 ## 📁 Repository Structure
 
 ```bash
-pawPULse/
+Pawpulse/
 ├── public/                 # Static files (favicons, assets)
 ├── src/
 │   ├── assets/             # Branding icons, Android/Apple badges, and logos
@@ -76,8 +76,8 @@ Ensure you have **Node.js** installed on your machine.
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/aqib-mansoor/pawPULse.git
-cd pawPULse
+git clone https://github.com/aqib-mansoor/Pawpulse.git
+cd Pawpulse
 ```
 
 ### 2. Install dependencies

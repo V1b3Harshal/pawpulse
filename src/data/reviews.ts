@@ -24,7 +24,7 @@ export const reviews: Review[] = [
     petType: 'Dog',
     petPhoto: 'https://images.pexels.com/photos/1805164/pexels-photo-1805164.jpeg',
     rating: 5,
-    text: "pawPULse saved my cat's life with medicine reminders. The app is intuitive and the notifications are spot on.",
+    text: "Pawpulse saved my cat's life with medicine reminders. The app is intuitive and the notifications are spot on.",
     date: '2 weeks ago',
     verified: true,
     helpful: 24,

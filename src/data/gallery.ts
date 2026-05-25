@@ -8,7 +8,7 @@ export const galleryImages: GalleryImage[] = [
   {
     id: 1,
  src: 'https://images.pexels.com/photos/1805164/pexels-photo-1805164.jpeg',
-    alt: 'Happy golden retriever running in park using pawPULse',
+    alt: 'Happy golden retriever running in park using Pawpulse',
   },
   {
     id: 2,
@@ -53,6 +53,6 @@ export const galleryImages: GalleryImage[] = [
   {
     id: 10,
     src: 'https://picsum.photos/id/100/400/300',
-    alt: 'Smart device showing pawPULse application view',
+    alt: 'Smart device showing Pawpulse application view',
   },
 ];

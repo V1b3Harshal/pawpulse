@@ -15,7 +15,7 @@ const GALLERY_DATA: GalleryItem[] = [
   {
     id: 1,
     url: 'https://images.pexels.com/photos/1805164/pexels-photo-1805164.jpeg',
-    alt: 'Happy golden retriever running in park using pawPULse app tracking tools',
+    alt: 'Happy golden retriever running in park using Pawpulse app tracking tools',
     petName: 'Max',
     category: 'Dog Tracker',
     defaultHearts: 154,
@@ -158,7 +158,7 @@ export default function GallerySection() {
             <h2 className="text-4xl sm:text-5xl font-black text-slate-900 leading-tight">
               Pets Love{' '}
               <span className="bg-gradient-to-r from-emerald-600 to-teal-500 bg-clip-text text-transparent">
-                pawPULse
+                Pawpulse
               </span>{' '}
               🐕🐈
             </h2>

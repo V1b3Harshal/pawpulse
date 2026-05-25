@@ -345,7 +345,7 @@ export default function Pricing() {
               </ul>
 
               <button
-                onClick={() => alert('Welcome to pawPULse Free!')}
+                onClick={() => alert('Welcome to Pawpulse Free!')}
                 className="w-full py-4 rounded-2xl font-bold text-sm border border-gray-200 hover:border-emerald-500 text-gray-700 hover:text-emerald-700 bg-gray-50 hover:bg-emerald-50 transition-all duration-300 cursor-pointer"
               >
                 Get Started Free

@@ -54,13 +54,13 @@ export default function About() {
               Who We Are
             </span>
             <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black text-white mt-6 mb-6 leading-tight">
-              About pawPULse
+              About Pawpulse
             </h2>
             <p className="text-lg text-emerald-100/70 leading-relaxed mb-6">
-              pawPULse is a modern pet care management platform designed to help pet owners organize and simplify every aspect of their pet's life.
+              Pawpulse is a modern pet care management platform designed to help pet owners organize and simplify every aspect of their pet's life.
             </p>
             <p className="text-emerald-100/45 leading-relaxed text-sm">
-              From feeding schedules and medicine reminders to budget tracking, activity timelines, and birthday celebrations — pawPULse keeps everything connected in one place. We remove the stress of manual tracking so you can focus on building lifelong memories with your pets.
+              From feeding schedules and medicine reminders to budget tracking, activity timelines, and birthday celebrations — Pawpulse keeps everything connected in one place. We remove the stress of manual tracking so you can focus on building lifelong memories with your pets.
             </p>
           </motion.div>
 

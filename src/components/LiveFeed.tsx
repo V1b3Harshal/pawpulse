@@ -128,7 +128,7 @@ export default function LiveFeed() {
             </h2>
             
             <p className="text-slate-650 text-base leading-relaxed font-medium">
-              See how pet owners are using pawPULse to streamline daily care routines. Pet parents around the globe log daily milestones, health marks, medicine dosages, and fitness steps seamlessly.
+              See how pet owners are using Pawpulse to streamline daily care routines. Pet parents around the globe log daily milestones, health marks, medicine dosages, and fitness steps seamlessly.
             </p>
 
             <div className="flex flex-col gap-4 mt-2">

@@ -46,7 +46,7 @@ export default function Navbar() {
             >
               <img
                 src={logoImg}
-                alt="pawPULse Logo"
+                alt="Pawpulse Logo"
                 className="h-10 w-auto object-contain rounded-full bg-emerald-500/10 p-0.5 border border-emerald-500/20"
               />
               <span className={`tracking-wide transition-all duration-300 bg-gradient-to-r bg-clip-text text-transparent ${
@@ -54,7 +54,7 @@ export default function Navbar() {
                   ? 'from-emerald-600 via-emerald-500 to-teal-500'
                   : 'from-slate-900 via-slate-800 to-emerald-600'
               }`}>
-                pawPULse
+                Pawpulse
               </span>
             </a>
 
